@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Fandy Store — Belanja Online</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#"><span class="brand-mark">F</span> FANDY<span>STORE</span></a>
+  <nav><a href="#produk">Produk</a><a href="#tentang">Tentang</a></nav>
+  <div class="top-actions"><button id="authBtn" class="btn btn-light">Masuk</button><button id="cartBtn" class="btn btn-dark">Keranjang <b id="cartCount">0</b></button></div>
+</header>
+<section class="hero">
+  <div class="hero-copy"><p class="eyebrow">TOKO ONLINE • MUDAH & PRAKTIS</p><h1>Temukan gaya<br><em>terbaikmu.</em></h1><p>Belanja pilihan produk favorit dengan proses pemesanan yang sederhana dan nyaman.</p><a class="btn btn-dark" href="#produk">Jelajahi Produk <span>↗</span></a></div>
+  <div class="hero-art"><div class="hero-circle"></div><div class="hero-label">NEW<br>COLLECTION</div><div class="hero-card">F<br><small>FANDY STORE</small></div></div>
+</section>
+<main>
+  <section id="produk" class="section">
+    <div class="section-head"><div><p class="eyebrow">PILIHAN UNTUKMU</p><h2>Produk pilihan</h2></div><div class="search-wrap"><input id="search" placeholder="Cari produk..."></div></div>
+    <div id="productGrid" class="product-grid"><p class="muted">Hubungkan Supabase untuk menampilkan produk.</p></div>
+  </section>
+  <section id="adminPanel" class="section admin-panel hidden">
+    <div class="section-head"><div><p class="eyebrow">AREA ADMIN</p><h2>Kelola toko</h2></div><span class="pill">Administrator</span></div>
+    <form id="productForm" class="admin-form">
+      <input id="pName" placeholder="Nama produk" required><input id="pPrice" type="number" min="1" placeholder="Harga (Rp)" required>
+      <input id="pStock" type="number" min="0" placeholder="Stok" required><input id="pImage" type="url" placeholder="URL gambar (opsional)">
+      <textarea id="pDescription" placeholder="Deskripsi produk"></textarea><button class="btn btn-dark">Simpan produk</button>
+    </form>
+    <div id="adminProducts" class="admin-list"></div>
+    <h3 class="subheading">Pesanan pelanggan</h3><div id="ordersList" class="orders-list"></div>
+  </section>
+  <section id="tentang" class="about"><p class="eyebrow">TENTANG TOKO</p><h2>Belanja lebih sederhana.</h2><p>Fandy Store merupakan contoh aplikasi e-commerce sederhana untuk pembelajaran Cloud Computing. Data produk dan pesanan disimpan pada database cloud Supabase.</p></section>
+</main>
+<footer>© 2026 Fandy Store · Project Cloud Computing</footer>
+<div id="modal" class="modal hidden"><div class="modal-card"><button id="closeModal" class="close">×</button><div id="modalContent"></div></div></div>
+<div id="toast" class="toast"></div>
+<script src="app.js"></script>
+</body></html>

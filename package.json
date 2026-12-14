@@ -1,0 +1,8 @@
+{
+  "name": "tokobaju-cloud",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aplikasi penjualan online sederhana berbasis Supabase dan Vercel",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
